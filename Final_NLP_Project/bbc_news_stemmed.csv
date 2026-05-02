@@ -1,11 +1,11 @@
-ArticleId,Category,Text,Text_stemmed
-1,tech,tv future in the hands of viewers with new digital systems,tv futur hand viewer new digit system
-2,business,worldcom boss left books alone and denied fraud,worldcom boss left book alon deni fraud
-3,sport,tigers roar to victory in final match of the season,tiger roar victori final match season
-4,politics,government announces new tax plan to help small business,govern announc new tax plan help small busi
-5,entertainment,movie awards season begins with high expectations,movi award season begin high expect
-6,tech,new software release dates announced for next month,new softwar releas date announc next month
-7,business,stock market reaches record high after economic report,stock market reach record high econom report
-8,sport,national team wins gold medal in world championship,nation team win gold medal world championship
-9,politics,elections scheduled for early next year across the country,elect schedul earli next year across countri
-10,entertainment,famous actor signs contract for three new films,famou actor sign contract three new film
+ArticleId,Category,Stemmed_Text
+1,tech,tv futur hand viewer new digit system
+2,business,worldcom boss left book alon deni fraud
+3,sport,tiger roar victori final match season
+4,politics,govern announc new tax plan help small busi
+5,entertainment,movi award season begin high expect
+6,tech,new softwar releas date announc next month
+7,business,stock market reach record high econom report
+8,sport,nation team win gold medal world championship
+9,politics,elect schedul earli next year across countri
+10,entertainment,famou actor sign contract three new film
